@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FAST Feedback Autofiller</title>
+    <link rel="stylesheet" href="./popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1>FAST Feedback Autofiller</h1>
+      <p class="hint">Pick an option to apply to every question.</p>
+    </header>
+
+    <main>
+      <div id="buttons" class="buttons" role="group" aria-label="Likert options"></div>
+
+      <label class="checkbox">
+        <input type="checkbox" id="fillText" />
+        <span>Also fill text boxes from saved templates</span>
+      </label>
+
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+    </main>
+
+    <footer>
+      <a href="#" id="openOptions">⚙ Manage templates</a>
+    </footer>
+
+    <script type="module" src="./popup.ts"></script>
+  </body>
+</html>

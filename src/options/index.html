@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FAST Feedback Autofiller — Settings</title>
+    <link rel="stylesheet" href="./options.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>FAST Feedback Autofiller</h1>
+        <p class="subtitle">Saved templates for open-ended text boxes</p>
+      </header>
+
+      <section class="info">
+        <p>
+          Each template fills a text box on the feedback page when its
+          <strong>label keyword</strong> appears in the question heading
+          (case-insensitive). The first matching template wins.
+        </p>
+      </section>
+
+      <section>
+        <div id="templates" class="templates"></div>
+        <button type="button" id="addTemplate" class="secondary">
+          + Add template
+        </button>
+      </section>
+
+      <footer>
+        <button type="button" id="save" class="primary">Save</button>
+        <span id="status" class="status" role="status" aria-live="polite"></span>
+      </footer>
+    </main>
+
+    <script type="module" src="./options.ts"></script>
+  </body>
+</html>

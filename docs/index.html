@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FAST Feedback Autofiller — Install</title>
+    <meta
+      name="description"
+      content="One-click Chrome extension to fill FAST/NUCES course feedback forms on flexstudent.nu.edu.pk."
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>FAST Feedback Autofiller</h1>
+        <p class="tag">
+          A Chrome extension that fills the FAST/NUCES course-feedback forms on
+          <code>flexstudent.nu.edu.pk</code> in one click. Pick an option in the
+          popup, every radio row gets filled. You still click Submit yourself.
+        </p>
+
+        <div class="cta">
+          <a
+            class="button primary"
+            href="https://github.com/Lala-Mumtaz-Ali/course-feedback-autofiller/releases/latest"
+            >Download latest release</a
+          >
+          <a
+            class="button secondary"
+            href="https://github.com/Lala-Mumtaz-Ali/course-feedback-autofiller"
+            >View source on GitHub</a
+          >
+        </div>
+      </header>
+
+      <section>
+        <h2>Install in 5 steps</h2>
+        <ol class="steps">
+          <li>
+            <strong>Download</strong> the latest
+            <code>course-feedback-autofiller-vX.Y.Z.zip</code> from the
+            <a
+              href="https://github.com/Lala-Mumtaz-Ali/course-feedback-autofiller/releases/latest"
+              >releases page</a
+            >.
+          </li>
+          <li>
+            <strong>Extract the zip</strong> to a folder you'll remember
+            (Desktop is fine). Don't delete this folder later — Chrome loads
+            the extension from it directly.
+          </li>
+          <li>
+            Open
+            <code>chrome://extensions</code> in Chrome and turn on
+            <strong>Developer mode</strong> (top-right toggle).
+          </li>
+          <li>
+            Click <strong>Load unpacked</strong> and select the extracted
+            folder. The extension icon appears in the toolbar — pin it.
+          </li>
+          <li>
+            Open a feedback form on
+            <code>flexstudent.nu.edu.pk</code>, click the icon, and pick an
+            option. Done.
+          </li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>Optional: text-box templates</h2>
+        <p>
+          The form has a few open-ended boxes (Course Content, Lab Quality,
+          etc.). Click <em>Manage templates</em> in the popup to save canned
+          answers. Each template has a <strong>Label contains</strong> keyword
+          (case-insensitive substring of the box's heading) and the
+          <strong>Text to fill</strong>. The first matching template wins.
+          Boxes with no match are left blank.
+        </p>
+      </section>
+
+      <section>
+        <h2>FAQ</h2>
+        <details>
+          <summary>Is this safe?</summary>
+          <p>
+            The extension runs entirely in your browser. It only activates on
+            <code>flexstudent.nu.edu.pk</code> (you can verify in the manifest).
+            It does not bypass authentication, scrape data, or send anything to
+            the server beyond what the form would normally submit when
+            <em>you</em> click Submit. Your saved templates sync via
+            <code>chrome.storage.sync</code> across browsers signed into the
+            same Google account.
+          </p>
+        </details>
+        <details>
+          <summary>Why isn't this on the Chrome Web Store?</summary>
+          <p>
+            The Web Store requires a one-time $5 developer fee. This project
+            stays free for everyone — both the developer and you. The trade-off
+            is the Load-unpacked install flow above.
+          </p>
+        </details>
+        <details>
+          <summary>
+            Chrome keeps showing "Disable developer mode extensions" — is
+            something wrong?
+          </summary>
+          <p>
+            That's a normal warning Chrome shows for any extension installed
+            outside the Web Store. Click <strong>Cancel</strong> / dismiss it.
+            The extension keeps working. The only way to remove that banner
+            permanently is publishing to the Web Store.
+          </p>
+        </details>
+        <details>
+          <summary>Does this work on mobile?</summary>
+          <p>
+            No. Mobile Chrome doesn't support extensions. You'd need
+            <a href="https://kiwibrowser.com/">Kiwi Browser</a> on Android,
+            which supports Chrome extensions, but it isn't officially supported
+            by this project.
+          </p>
+        </details>
+        <details>
+          <summary>Does it auto-submit?</summary>
+          <p>
+            Never. Filling and submitting are intentionally separate. Review
+            the form, then click Submit yourself.
+          </p>
+        </details>
+      </section>
+
+      <footer>
+        <p>
+          Open source under the MIT license · Issues and pull requests welcome
+          on
+          <a
+            href="https://github.com/Lala-Mumtaz-Ali/course-feedback-autofiller"
+            >GitHub</a
+          >.
+        </p>
+      </footer>
+    </main>
+  </body>
+</html>
